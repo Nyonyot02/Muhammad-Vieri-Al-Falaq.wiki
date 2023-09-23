@@ -1,0 +1,1 @@
+Seorang individu yang ingin memulai perjalanan berpikir dalam ranah filsafat, melalui penggunaan bahasa sastra, mentransfer ilmu melalui pendekatan psikologi, dan menerapkannya dalam bentuk seni. Semoga perjalanan ini diberkahi dan mendapat kelancaran. Aamiin.
